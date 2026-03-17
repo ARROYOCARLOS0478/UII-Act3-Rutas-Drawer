@@ -24,6 +24,14 @@ lib/main.dart: Configuración del MaterialApp. Define las rutas: '/' para Inicio
 Por favor, entrega el código bloque por bloque indicando claramente el nombre del archivo al que pertenece cada fragmento.
 
 ## Imagenes
+<img width="1205" height="799" alt="image" src="https://github.com/user-attachments/assets/4bd61c14-5f03-48a8-931c-d500c8bcdd84" />
+<img width="1207" height="789" alt="image" src="https://github.com/user-attachments/assets/c590e899-8868-4955-8af4-4cb9dea330fd" />
+<img width="1192" height="787" alt="image" src="https://github.com/user-attachments/assets/bdcacc81-110c-4038-9ba8-919fad12f3c8" />
+<img width="1196" height="792" alt="image" src="https://github.com/user-attachments/assets/722e417c-c700-417f-9e5c-fe787deae9a5" />
+<img width="449" height="778" alt="image" src="https://github.com/user-attachments/assets/cb295f37-b26c-49f1-b8d3-e53e2f66b0e5" />
+<img width="457" height="781" alt="image" src="https://github.com/user-attachments/assets/c47b3fbe-5e50-47d1-a0aa-b731a96e1720" />
+<img width="461" height="780" alt="image" src="https://github.com/user-attachments/assets/d306d0b2-4b99-4096-a4c4-694e082f4140" />
+<img width="457" height="774" alt="image" src="https://github.com/user-attachments/assets/37e6e6eb-1e76-4bb0-8e03-c5cf89a19fb2" />
 
 
 ## Getting Started
